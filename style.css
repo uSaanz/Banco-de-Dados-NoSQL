@@ -1,0 +1,72 @@
+h1 {
+    color: black;
+    text-shadow: 2px 2px 2px gray;
+}
+h2 {
+    color: black;
+}
+body{
+    background-color: gray;
+}
+hr{
+    border: 0;
+    height: 1px;
+    background-color: black;
+    width: 50%;
+}
+.vendedores{
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-bottom: 10px;
+}
+.precos{
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium';
+}
+.produtos{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: black;
+    text-shadow: 2px 2px 2px gray;    
+}
+.botao {
+    background-color: green;
+    border: none;
+    color: white;
+    transform: scale(1.3);
+    border-radius: 15px;
+    margin-bottom: 50px;
+    padding: 10px 20px;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+    border-color: black;
+}
+.botao:hover {
+    background-color: darkgreen;
+    cursor: pointer;
+}
+.botao:active{
+    transform: scale(0.95);
+    box-shadow: 0 2px 4px black;
+}
+.container{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    text-align: justify ;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px black;
+}
+.imagens{
+    border-radius: 20px;
+    display: block;
+    margin: 20px auto;
+    max-width: 60%;
+    height: auto;
+    box-shadow: 0 4px 8px black;
+    transition: transform 0.3s   ease, box-shadow 0.3s ease;
+}
+.imagens:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px black;
+}

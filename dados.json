@@ -1,0 +1,38 @@
+[
+    {
+        "produtos": {
+            "prod123" : "Notebook Dell",
+            "prod124" : "Tablet",
+            "prod125" : "Iphone 16",
+            "prod126" : "Xbox One",
+            "prod127" : "RTX 4060"
+        }
+    },
+    {
+        "vendedor": {
+            "vend456" : "Vendedor: Renato",
+            "vend457" : "Vendedor: Bruno",
+            "vend458" : "Vendedor: Pedro",
+            "vend459" : "Vendedor: Enzo",
+            "vend460" : "Vendedor: Pablo"
+        }
+    },
+    {
+        "preco": {
+            "preco789" : "2550.00",
+            "preco790" : "3199.00",
+            "preco791" : "1999.00",
+            "preco792" : "1479.00",
+            "preco793" : "2300.00"
+        }
+    },
+    {
+        "imagemProdutos": {
+            "image001": "<img class='imagens'src='img/notebook.jpg' width='300px'>",
+            "image002": "<img class='imagens'src='img/tablet.jpg' width='300px'>",
+            "image003": "<img class='imagens'src='img/smartphone.jpg' width='300px'>",
+            "image004": "<img class='imagens'src='img/xboxone.jpeg' width='300px'>",
+            "image005": "<img class='imagens'src='img/4060.jpg' width='300px'>"
+        }
+    }
+]
